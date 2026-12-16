@@ -1,0 +1,5 @@
+.envg
+--pycache--/
+venv/
+*.log
+*.pyc
